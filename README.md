@@ -17,8 +17,8 @@ JavaScript, no Python environment.
 
 ## Install
 
-Download a Linux (x86_64) binary from the
-[releases](https://github.com/DylanCosto/lrQC/releases), or build it with Rust 1.91 or newer:
+Download the [Linux x86_64 binary](https://github.com/DylanCosto/lrQC/releases/latest)
+or install [lrqc from crates.io](https://crates.io/crates/lrqc) with Rust 1.91 or newer.
 
 ```sh
 cargo install --locked lrqc --version 0.9.2
