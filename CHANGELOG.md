@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.2 (2026-12-11)
+
+- The README includes the crates.io installation command and a version check.
+  Screenshots and documentation links work outside a Git checkout.
+- Updated the package categories. No changes to report calculations.
+
 ## 0.9.1 (2026-11-16)
 
 - A read Q computed from base qualities (reads without a `qs` tag) now matches dorado's:
