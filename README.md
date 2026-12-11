@@ -9,9 +9,9 @@ and for the whole run: pass/warn/fail checks, barcode comparisons, and a screen 
 controls, contaminants and leftover adapters and barcodes. One self-contained HTML page, no
 JavaScript, no Python environment.
 
-![The overview of a PacBio 96-plex run: run totals, every check across 96 barcodes, and which barcodes warn](docs/images/overview.jpg)
+![The overview of a PacBio 96-plex run: run totals, every check across 96 barcodes, and which barcodes warn](https://raw.githubusercontent.com/DylanCosto/lrQC/master/docs/images/overview.jpg)
 
-![One barcode's read length and read quality, with the pass, warn and fail bands](docs/images/barcode.jpg)
+![One barcode's read length and read quality, with the pass, warn and fail bands](https://raw.githubusercontent.com/DylanCosto/lrQC/master/docs/images/barcode.jpg)
 
 *From PacBio's public 2021 microbial 96-plex run.*
 
@@ -21,7 +21,8 @@ Download a Linux (x86_64) binary from the
 [releases](https://github.com/DylanCosto/lrQC/releases), or build it with Rust 1.91 or newer:
 
 ```sh
-cargo install --git https://github.com/DylanCosto/lrQC
+cargo install --locked lrqc --version 0.9.1
+lrqc --version
 ```
 
 ## Quick start
@@ -47,14 +48,14 @@ base modifications. Each check passes, warns or fails, with levels you can chang
 
 ## More
 
-- [Using lrQC](docs/usage.md): inputs, barcodes, every check and its levels, options,
+- [Using lrQC](https://github.com/DylanCosto/lrQC/blob/master/docs/usage.md): inputs, barcodes, every check and its levels, options,
   `--watch`, `compare`, performance and limits.
-- [How lrQC works](docs/methods.md): the methods behind the checks and how they were validated.
-- [Benchmarks](BENCHMARKS.md): lrQC against eight long-read QC tools.
-- [The per-read table](docs/per-read.md) and the [changelog](CHANGELOG.md).
+- [How lrQC works](https://github.com/DylanCosto/lrQC/blob/master/docs/methods.md): the methods behind the checks and how they were validated.
+- [Benchmarks](https://github.com/DylanCosto/lrQC/blob/master/BENCHMARKS.md): lrQC against eight long-read QC tools.
+- [The per-read table](https://github.com/DylanCosto/lrQC/blob/master/docs/per-read.md) and the [changelog](https://github.com/DylanCosto/lrQC/blob/master/CHANGELOG.md).
 
 ## License
 
 MIT. Built-in reference sequences come from NCBI, Thermo Fisher (ERCC), Lexogen (SIRV), ONT
-and PacBio; see [How lrQC works](docs/methods.md). If lrQC helps your work, please cite
+and PacBio; see [How lrQC works](https://github.com/DylanCosto/lrQC/blob/master/docs/methods.md). If lrQC helps your work, please cite
 https://github.com/DylanCosto/lrQC.
